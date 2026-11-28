@@ -1,6 +1,6 @@
 cask "dispatch" do
-  version "1.5.0"
-  sha256 "88e11429caaa2ce6d2a293c3ccf774c4249050499d8c3f1983c0fb2b624161ae"
+  version "1.5.1"
+  sha256 "56ea36404d3ed759218840fa41ca3cdcdf00d58910a09e21362dc1fd0ef9f588"
 
   url "https://github.com/fylzero/dispatch/releases/download/v#{version}/Dispatch-macos-arm64.dmg"
   name "Dispatch"
