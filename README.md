@@ -1,15 +1,16 @@
 # fylzero/tap
 
-Homebrew casks for [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
+Homebrew casks for [Conduit](https://github.com/fylzero/conduit), [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
 
 ```sh
+brew install fylzero/tap/conduit
 brew install fylzero/tap/dispatch
 brew install fylzero/tap/lockshot
 brew install fylzero/tap/recon
 brew install fylzero/tap/shipyard
 ```
 
-Each app updates itself, so `brew upgrade` leaves them alone unless you pass `--greedy`. `brew uninstall --zap fylzero/tap/<app>` also removes its settings and caches.
+Dispatch, Lockshot, Recon and Shipyard update themselves, so `brew upgrade` leaves them alone unless you pass `--greedy`. Conduit doesn't update itself yet, so `brew upgrade` updates it. `brew uninstall --zap fylzero/tap/<app>` also removes its settings and caches.
 
 ## How the casks stay current
 
