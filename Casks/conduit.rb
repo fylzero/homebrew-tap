@@ -13,7 +13,7 @@ cask "conduit" do
   end
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :ventura
 
   app "Conduit.app"
 
