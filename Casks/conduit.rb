@@ -1,6 +1,6 @@
 cask "conduit" do
-  version "0.1.0"
-  sha256 "0e70615020006db2cc048366ce488208bf0b1875f75d0f757e8f1dc455cece6e"
+  version "1.1.0"
+  sha256 "c8f7468815824c87b99fef5a10c5dd950ca0c2f5faa179135694c807436a9c2c"
 
   url "https://github.com/fylzero/conduit/releases/download/v#{version}/Conduit-macos-arm64.dmg"
   name "Conduit"
