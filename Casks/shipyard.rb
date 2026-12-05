@@ -1,6 +1,6 @@
 cask "shipyard" do
-  version "1.22.2"
-  sha256 "081ecd5fdd247c2b68610e59b64f44bd3302db28328c09d5e30a151badfe9d7a"
+  version "1.23.0"
+  sha256 "ae65d6979a8dcb52e75fb56ecb5f77295b166cdb0538c0576222004fc9b5d643"
 
   url "https://github.com/fylzero/shipyard/releases/download/v#{version}/Shipyard-macos-arm64.dmg"
   name "Shipyard"
