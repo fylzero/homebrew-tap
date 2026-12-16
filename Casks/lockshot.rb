@@ -1,6 +1,6 @@
 cask "lockshot" do
-  version "1.10.0"
-  sha256 "588acf045c5d0fe623d49ac1d57c92d7e59272e1ce954ea162c2b9adfe499e6b"
+  version "1.12.0"
+  sha256 "bb535f1e1b5fb578f38cf108be43192f0249ecd315c9db8e24770effb8f29a6b"
 
   url "https://github.com/fylzero/lockshot/releases/download/v#{version}/Lockshot-macos-arm64.dmg"
   name "Lockshot"
