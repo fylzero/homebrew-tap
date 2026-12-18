@@ -1,6 +1,6 @@
 cask "recon" do
-  version "1.22.0"
-  sha256 "504189c9dde8a80c69e980f3e71b0039e44da9795785472bbdeefcc4784e8502"
+  version "1.22.1"
+  sha256 "007b4022f7925c3145dc9bf1005273602008a084f6ff76973945fbb6cbb9e80d"
 
   url "https://github.com/fylzero/recon/releases/download/v#{version}/Recon-macos-arm64.dmg"
   name "Recon"
