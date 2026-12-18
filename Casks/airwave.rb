@@ -5,7 +5,7 @@ cask "airwave" do
   url "https://github.com/fylzero/airwave-releases/releases/download/v#{version}/Airwave-macos-arm64.dmg"
   name "Airwave"
   desc "Real-time vocal DSP processor and virtual microphone"
-  homepage "https://airwave.razorkode.com"
+  homepage "https://airwave.razorkode.com/"
 
   livecheck do
     url :url
@@ -14,7 +14,7 @@ cask "airwave" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Airwave.app"
 

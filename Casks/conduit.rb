@@ -5,7 +5,7 @@ cask "conduit" do
   url "https://github.com/fylzero/conduit-releases/releases/download/v#{version}/Conduit-macos-arm64.dmg"
   name "Conduit"
   desc "Android file transfer over USB and WiFi"
-  homepage "https://conduit.razorkode.com"
+  homepage "https://conduit.razorkode.com/"
 
   livecheck do
     url :url
@@ -14,7 +14,7 @@ cask "conduit" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Conduit.app"
 
