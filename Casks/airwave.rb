@@ -5,7 +5,7 @@ cask "airwave" do
   url "https://github.com/fylzero/airwave-releases/releases/download/v#{version}/Airwave-macos-arm64.dmg"
   name "Airwave"
   desc "Real-time vocal DSP processor and virtual microphone"
-  homepage "https://philiptheobald.com/projects#airwave"
+  homepage "https://airwave.razorkode.com"
 
   livecheck do
     url :url

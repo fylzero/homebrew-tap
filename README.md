@@ -1,6 +1,6 @@
 # fylzero/tap
 
-Homebrew casks for [Airwave](https://philiptheobald.com/projects#airwave), [Conduit](https://github.com/fylzero/conduit), [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
+Homebrew casks for [Airwave](https://airwave.razorkode.com), [Conduit](https://github.com/fylzero/conduit), [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
 
 ```sh
 brew install fylzero/tap/airwave
