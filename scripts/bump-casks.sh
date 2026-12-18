@@ -24,6 +24,7 @@ app_name() {
 repo_name() {
   case $1 in
     airwave) echo airwave-releases ;;
+    conduit) echo conduit-releases ;;
     *) echo "$1" ;;
   esac
 }

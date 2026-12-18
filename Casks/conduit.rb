@@ -2,18 +2,19 @@ cask "conduit" do
   version "1.1.0"
   sha256 "c8f7468815824c87b99fef5a10c5dd950ca0c2f5faa179135694c807436a9c2c"
 
-  url "https://github.com/fylzero/conduit/releases/download/v#{version}/Conduit-macos-arm64.dmg"
+  url "https://github.com/fylzero/conduit-releases/releases/download/v#{version}/Conduit-macos-arm64.dmg"
   name "Conduit"
-  desc "Android file transfer over USB"
-  homepage "https://github.com/fylzero/conduit"
+  desc "Android file transfer over USB and WiFi"
+  homepage "https://conduit.razorkode.com"
 
   livecheck do
     url :url
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :ventura
+  depends_on macos: ">= :ventura"
 
   app "Conduit.app"
 

@@ -1,6 +1,6 @@
 # fylzero/tap
 
-Homebrew casks for [Airwave](https://airwave.razorkode.com), [Conduit](https://github.com/fylzero/conduit), [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
+Homebrew casks for [Airwave](https://airwave.razorkode.com), [Conduit](https://conduit.razorkode.com), [Dispatch](https://github.com/fylzero/dispatch), [Lockshot](https://github.com/fylzero/lockshot), [Recon](https://github.com/fylzero/recon) and [Shipyard](https://github.com/fylzero/shipyard). Apple Silicon Macs only.
 
 ```sh
 brew install fylzero/tap/airwave
@@ -11,7 +11,7 @@ brew install fylzero/tap/recon
 brew install fylzero/tap/shipyard
 ```
 
-Airwave, Dispatch, Lockshot, Recon and Shipyard update themselves, so `brew upgrade` leaves them alone unless you pass `--greedy`. Conduit doesn't update itself yet, so `brew upgrade` updates it. `brew uninstall --zap fylzero/tap/<app>` also removes its settings and caches.
+All apps update themselves, so `brew upgrade` leaves them alone unless you pass `--greedy`. `brew uninstall --zap fylzero/tap/<app>` also removes settings and caches.
 
 ## How the casks stay current
 
