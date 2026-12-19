@@ -5,7 +5,7 @@ cask "lockshot" do
   url "https://github.com/fylzero/lockshot/releases/download/v#{version}/Lockshot-macos-arm64.dmg"
   name "Lockshot"
   desc "Screenshot capture and markup tool"
-  homepage "https://github.com/fylzero/lockshot"
+  homepage "https://lockshot.razorkode.com/"
 
   livecheck do
     url :url

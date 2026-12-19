@@ -5,7 +5,7 @@ cask "recon" do
   url "https://github.com/fylzero/recon/releases/download/v#{version}/Recon-macos-arm64.dmg"
   name "Recon"
   desc "Database management application"
-  homepage "https://github.com/fylzero/recon"
+  homepage "https://recon.razorkode.com/"
 
   livecheck do
     url :url

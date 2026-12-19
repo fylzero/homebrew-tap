@@ -5,7 +5,7 @@ cask "dispatch" do
   url "https://github.com/fylzero/dispatch/releases/download/v#{version}/Dispatch-macos-arm64.dmg"
   name "Dispatch"
   desc "Terminal emulator"
-  homepage "https://github.com/fylzero/dispatch"
+  homepage "https://dispatch.razorkode.com/"
 
   livecheck do
     url :url

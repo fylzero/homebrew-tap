@@ -5,7 +5,7 @@ cask "shipyard" do
   url "https://github.com/fylzero/shipyard/releases/download/v#{version}/Shipyard-macos-arm64.dmg"
   name "Shipyard"
   desc "Git client"
-  homepage "https://github.com/fylzero/shipyard"
+  homepage "https://shipyard.razorkode.com/"
 
   livecheck do
     url :url
