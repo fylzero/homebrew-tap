@@ -1,6 +1,6 @@
 cask "airwave" do
-  version "1.0.5"
-  sha256 "008abc91cd30d05897cf134e3a0789db44f3e4752ab93a3f63b72ddb6b10a331"
+  version "1.0.6"
+  sha256 "9685d54f1710f9280612818b6bb8e9d712a861991a6d00a9ebf2c947a58b1bde"
 
   url "https://github.com/fylzero/airwave-releases/releases/download/v#{version}/Airwave-macos-arm64.dmg"
   name "Airwave"
