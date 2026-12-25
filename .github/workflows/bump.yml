@@ -14,7 +14,31 @@ permissions:
 concurrency: bump
 
 jobs:
+  # Run the hourly release check on Ubuntu so we only request a macOS runner
+  # (which can time out under capacity constraints) when a cask actually changes.
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      casks: ${{ steps.check.outputs.casks }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check for new releases
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          scripts/bump-casks.sh
+          changed=$(git diff --name-only -- Casks | sed 's|^Casks/||; s|\.rb$||' | paste -sd ' ' -)
+          if [[ -z "$changed" ]]; then
+            echo "Nothing to bump"
+            exit 0
+          fi
+          echo "casks=$changed" >> "$GITHUB_OUTPUT"
+
   bump:
+    needs: check
+    if: needs.check.outputs.casks != ''
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v5
@@ -29,7 +53,7 @@ jobs:
       - name: Commit
         id: commit
         run: |
-          changed=$(git diff --name-only -- Casks | xargs -n1 basename 2>/dev/null | sed 's/\.rb$//' | paste -sd ' ' -)
+          changed=$(git diff --name-only -- Casks | sed 's|^Casks/||; s|\.rb$||' | paste -sd ' ' -)
           if [[ -z "$changed" ]]; then echo "Nothing to bump"; exit 0; fi
           echo "casks=$changed" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
